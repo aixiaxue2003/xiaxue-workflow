@@ -1,0 +1,25 @@
+# 媒体与素材
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+!docs/**/*.png
+
+# 项目产物
+qc/
+seg-*.mp4
+master.mp4
+*.zip
+
+# 环境
+.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db

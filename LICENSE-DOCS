@@ -1,0 +1,15 @@
+# 文档许可 / Documentation License
+
+docs/、AGENTS.md、README.md 及其翻译版本采用
+**Creative Commons Attribution 4.0 International (CC BY 4.0)** 许可。
+
+你可以自由地共享与改编，包括商用，条件只有一个：署名。
+
+署名格式建议：
+
+    夏雪视频制作工作流 (Xiaxue Video Workflow) — https://github.com/<YOUR_ACCOUNT>/xiaxue-video-workflow
+    许可：CC BY 4.0
+
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+scripts/ 下的代码不适用本许可，走根目录的 [LICENSE](LICENSE)（MIT）。
