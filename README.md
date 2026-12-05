@@ -2,7 +2,7 @@
 
 **Xiaxue Workflow — 给 AI Agent 用的视频生产纪律：机器门 → 七维盲审 → 分档渲染 → 交付。当前覆盖视频线。**
 
-[English summary](#english) · [工作流总览](docs/01-工作流.md) · [七维盲审](docs/02-七维盲审与机器门.md) · [节奏与声音](docs/03-节奏与声音.md) · [渲染组织](docs/04-无限画布与渲染.md) · [口播精剪](docs/05-口播精剪.md)
+[English](README.en.md) · [工作流总览](docs/01-工作流.md) · [七维盲审](docs/02-七维盲审与机器门.md) · [节奏与声音](docs/03-节奏与声音.md) · [渲染组织](docs/04-无限画布与渲染.md) · [口播精剪](docs/05-口播精剪.md)
 
 ---
 
