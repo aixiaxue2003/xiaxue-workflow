@@ -1,6 +1,6 @@
-# 夏雪视频制作工作流
+# 夏雪工作流
 
-**Xiaxue Video Workflow — 一套给 AI Agent 用的视频生产纪律：机器门 → 七维盲审 → 分档渲染 → 交付。**
+**Xiaxue Workflow — 给 AI Agent 用的视频生产纪律：机器门 → 七维盲审 → 分档渲染 → 交付。当前覆盖视频线。**
 
 [English summary](#english) · [工作流总览](docs/01-工作流.md) · [七维盲审](docs/02-七维盲审与机器门.md) · [节奏与声音](docs/03-节奏与声音.md) · [渲染组织](docs/04-无限画布与渲染.md) · [口播精剪](docs/05-口播精剪.md)
 
@@ -50,7 +50,7 @@ cp -r skills/* ~/.claude/skills/
 ## 快速开始
 
 ```bash
-git clone https://github.com/aixiaxue2003/xiaxue-video-workflow.git && cd xiaxue-video-workflow
+git clone https://github.com/aixiaxue2003/xiaxue-workflow.git && cd xiaxue-workflow
 
 # 1. 开工前体检：确认 ffmpeg / ffprobe / node / python 在
 node scripts/toolcheck.mjs
