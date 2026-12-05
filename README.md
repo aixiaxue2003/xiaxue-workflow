@@ -23,6 +23,30 @@ AI 生成视频最大的浪费不是生成失败，是「看起来像成了」�
 
 这些问题机器都测得出，人的眼睛反而容易漏。所以把能测的先用机器测掉，剩下的审美判断再交给人或模型，而且要**盲审**——不看制作过程，只看成品。
 
+## 安装成技能（给 Agent 用）
+
+这个仓库本身就是一套 Agent Skills。三种装法：
+
+```bash
+# DSH
+cp -r skills/* ~/.dsh/skills/
+
+# Claude Code
+cp -r skills/* ~/.claude/skills/
+
+# 或直接指到仓库（任意支持 SKILL.md 的 agent）
+```
+
+装完这三个技能：
+
+| 技能 | 什么时候触发 |
+|---|---|
+| ideo-workflow | 「做一条视频」「出成片」「这条片子怎么验收」 |
+| koubo-editing | 「帮我剪口播」「挑 take」「出切点」 |
+| segmented-render | 「渲片子」「重渲第 3 段」「整片重烧太慢」 |
+
+技能只写流程与判据，命令都指向本仓库的 scripts/；docs/ 是细则，技能里按需引用。
+
 ## 快速开始
 
 ```bash
@@ -64,6 +88,10 @@ docs/
   04-无限画布与渲染.md       片段节点、局部重渲、分批渲染
   05-口播精剪.md             挑 Take、留白、拼接
   06-拉丝金属暗场.md         暗场风格骨架（不含具体色值）
+skills/
+  video-workflow/SKILL.md   主入口：九阶段 + 两道门
+  koubo-editing/SKILL.md    口播精剪
+  segmented-render/SKILL.md 分档渲染与局部重渲
 scripts/
   qc_gates.py               M01–M13 自动判定
   toolcheck.mjs             开工前环境体检
