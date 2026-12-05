@@ -26,7 +26,7 @@ AI 生成视频最大的浪费不是生成失败，是「看起来像成了」�
 ## 快速开始
 
 ```bash
-git clone <this-repo> && cd ai-video-workflow
+git clone https://github.com/dshxiaxue-spectral-drape/xiaxue-video-workflow.git && cd xiaxue-video-workflow
 
 # 1. 开工前体检：确认 ffmpeg / ffprobe / node / python 在
 node scripts/toolcheck.mjs
